@@ -93,6 +93,10 @@
         {
           "version": "0.8.4",
           "update_link": "https://raw.githubusercontent.com/laisoli19/radar-conector/main/radar-conector-0.8.4.xpi"
+        },
+        {
+          "version": "0.8.5",
+          "update_link": "https://raw.githubusercontent.com/laisoli19/radar-conector/main/radar-conector-0.8.5.xpi"
         }
       ]
     }
